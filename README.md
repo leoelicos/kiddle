@@ -1,22 +1,24 @@
 # Kiddle
 
-Modern, fun, mobile-playable timed letter-guessing game (originally BCS Word Guess).
+A timed 4-letter word guessing game for kids. Originally a University of Sydney Coding Boot Camp project (BCS 04 / Word Guess), later called Kiddle.
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ## Play
 
-Live on GitHub Pages: [https://leoelicos.github.io/bcs-04-word-guess/](https://leoelicos.github.io/bcs-04-word-guess/)
+Live on Vercel: _coming soon — set after deploy._
+
+The previous GitHub Pages address, [leoelicos.github.io/kiddle](https://leoelicos.github.io/kiddle/), keeps serving the same app.
 
 ## Features
 
 - Timed 4-letter word guessing
-- Large on-screen keyboard (mobile-friendly)
+- Large on-screen keyboard (fits down to 320px, including landscape phones)
 - Physical keyboard still works
-- Tile flip/pop animations
-- Wins & losses persisted in localStorage
-- Haptic feedback on supported devices
-- Dark, clean, responsive UI
+- Tile pop animations, with reduced-motion support
+- Wins and losses persisted in `localStorage`
+- Haptic feedback on supported devices (skipped when reduced motion is requested)
+- Accessible, WCAG 2.2 AA-tested UI
 
 ## How to play
 
@@ -24,6 +26,21 @@ Live on GitHub Pages: [https://leoelicos.github.io/bcs-04-word-guess/](https://l
 2. Guess letters before the 10-second timer hits zero
 3. Correct letters fill the tiles
 4. Fill all four tiles to win
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+```bash
+npm run check      # lint, typecheck, unit tests, production build
+npm test           # Vitest unit tests
+npm run test:e2e   # Playwright (includes axe WCAG 2.2 AA)
+```
+
+Requires Node 22 or newer.
 
 ## Original
 
