@@ -6,7 +6,7 @@ A timed 4-letter word guessing game for kids. Originally a University of Sydney 
 
 ## Play
 
-Live on Vercel: _coming soon — set after deploy._
+Live on Vercel: [https://kiddle-five.vercel.app](https://kiddle-five.vercel.app)
 
 The previous GitHub Pages address, [leoelicos.github.io/kiddle](https://leoelicos.github.io/kiddle/), keeps serving the same app.
 
